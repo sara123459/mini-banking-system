@@ -1,0 +1,67 @@
+body{
+    font-family: Arial;
+    text-align:center;
+    margin:0;
+    padding:0;
+    height:100vh;
+
+    /* Animated Background */
+    background: linear-gradient(-45deg, #1e3c72, #2a5298, #6a11cb, #2575fc);
+    background-size: 400% 400%;
+    animation: gradientBG 10s ease infinite;
+}
+
+/* Animation Keyframes */
+@keyframes gradientBG {
+    0%{
+        background-position: 0% 50%;
+    }
+    50%{
+        background-position: 100% 50%;
+    }
+    100%{
+        background-position: 0% 50%;
+    }
+}
+
+.box{
+    width:300px;
+    margin:100px auto;
+    padding:20px;
+
+    /* 🔥 Glass Effect Added */
+    backdrop-filter: blur(10px);
+    background: rgba(255,255,255,0.2);
+
+    box-shadow:0 0 15px rgba(0,0,0,0.3);
+    border-radius:10px;
+    border:1px solid rgba(255,255,255,0.3);
+}
+
+input{
+    width:90%;
+    padding:8px;
+    margin:5px;
+    border-radius:5px;
+    border:1px solid #ccc;
+}
+
+button{
+    padding:8px 15px;
+    background:blue;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:darkblue;
+}
+
+a{
+    display:block;
+    margin:10px;
+    font-size:18px;
+    color:white;
+}
